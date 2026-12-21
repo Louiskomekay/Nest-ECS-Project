@@ -1,7 +1,7 @@
 # Nest-ECS-Project
 
 🟢 Goal
-To deploy and manage a production-ready, database-driven web application on AWS using Terraform Infrastructure as Code (IaC), enabling version-controlled, repeatable, and collaborative infrastructure deployments.
+To deploy and manage a production-ready, database-driven LAMP stack web application on AWS using Terraform Infrastructure as Code (IaC), enabling version-controlled, repeatable, and collaborative infrastructure deployments.
 
 🧱 Project Outline
 
